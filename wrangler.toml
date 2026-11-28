@@ -1,0 +1,10 @@
+name = "vn-market-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+[vars]
+PAY_TO = "0xce47830563595063b67cdebd67bbde641e2b33c8"
+PRICE_ATOMIC = "10000"
+FACILITATOR_URL = "https://facilitator.payai.network"
+FREE_MODE = "false"
